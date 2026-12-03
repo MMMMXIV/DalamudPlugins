@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/repo.json
 
 | プラグイン | バージョン | ソース・説明 |
 | --- | --- | --- |
-| DSR Meteor Pilot | 0.3.0.0 | [導入・使い方](plugins/DSRMeteorPilot/README.md) |
+| DSR Meteor Pilot | 0.3.1.0 | [導入・使い方](plugins/DSRMeteorPilot/README.md) |
 | MahjongXIV JP | 0.5.4.0 | [MahjongXIVJP](https://github.com/MMMMXIV/MahjongXIVJP) |
 
 DSR Meteor Pilotの移動にはvnavmeshが別途必要です。MahjongXIV JPはkuchris氏のMahjongXIVとは別プラグイン（コマンド /mjjp）です。旧「MahjongXIV（日本語対応版）」を入れていた場合は、それを削除してからMahjongXIV JPをインストールしてください。詳しい制限とビルド手順は各プラグインのソースリポジトリを参照してください。
