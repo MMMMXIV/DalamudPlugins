@@ -12,6 +12,10 @@ https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/repo.json
 
 自動移動にはvnavmeshが必要です。設定画面は `/dsrmeteor` で開きます。初回の担当塔への移動は手動です。
 
+## 0.3.2.0 の変更
+
+診断ログを最大30ファイル保持し、新しい記録を始めるときに古い日時のログから自動削除します。以前の上限で記録が停止した場合は `/dsrmeteor record on` で再開してください。
+
 ## 0.3.1.0 の変更
 
 - 最初の移動指示を送れた時に開始音、有効化拒否・エラー停止時にエラー音を再生。
