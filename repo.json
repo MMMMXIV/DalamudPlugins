@@ -3,7 +3,7 @@
     "Author": "MMMMXIV",
     "Name": "DSR Meteor Pilot",
     "InternalName": "DSRMeteorPilot",
-    "AssemblyVersion": "0.3.8.0",
+    "AssemblyVersion": "0.3.9.0",
     "Description": "絶竜詩P2のメテオ移動をサポートします。氷床・炎床を検知し、外周内の経路を再計算します。迂回できない場合は停止します。自動移動にはvnavmeshが必要です。初回担当塔への移動は手動です。",
     "Punchline": "絶竜詩P2のメテオ移動をサポート",
     "ApplicableVersion": "any",
@@ -14,14 +14,14 @@
       "movement"
     ],
     "RepoUrl": "https://github.com/MMMMXIV/DalamudPlugins/tree/main/plugins/DSRMeteorPilot",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/dist/DSRMeteorPilot/0.3.8.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/dist/DSRMeteorPilot/0.3.8.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/dist/DSRMeteorPilot/0.3.8.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/dist/DSRMeteorPilot/0.3.9.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/dist/DSRMeteorPilot/0.3.9.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/dist/DSRMeteorPilot/0.3.9.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797253451,
+    "LastUpdate": 1797368098,
     "IconUrl": "https://raw.githubusercontent.com/MMMMXIV/DalamudPlugins/main/images/DSRMeteorPilot.png",
-    "Changelog": "短い区間は床を避けられる直線を優先し、移動開始直後の加速中に期限不足で停止する問題を修正しました。"
+    "Changelog": "直線・迂回経路で移動開始直後に停止する問題を修正しました。加速中の進み具合に応じて到着判定の余裕を調整し、停止理由の表示を改善しました。"
   },
   {
     "Author": "MMMMXIV (based on MahjongXIV by kuchris)",
